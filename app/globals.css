@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-100 text-ink antialiased;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display text-ink;
+  }
+
+  p {
+    @apply text-slate-600;
+  }
+
+  a {
+    @apply text-accent-500;
+  }
+
+  a:hover {
+    @apply text-accent-600;
+  }
+
+  ::selection {
+    background: #d8c9b0;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-6xl px-6 pb-28 pt-20;
+  }
+
+  .section-title {
+    @apply text-2xl font-medium text-ink md:text-3xl;
+  }
+
+  .section-kicker {
+    @apply text-base text-accent-500;
+  }
+
+  .card {
+    @apply rounded-sm border border-slate-200 bg-white;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center rounded-sm bg-accent-500 px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-accent-600 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center rounded-sm border border-slate-300 px-6 py-3 text-base font-semibold text-ink transition-colors hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-500;
+  }
+
+  .text-link {
+    @apply font-semibold text-accent-500 underline decoration-slate-300 underline-offset-4 hover:text-accent-600 hover:decoration-accent-600;
+  }
+}
