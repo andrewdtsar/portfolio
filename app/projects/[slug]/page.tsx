@@ -8,7 +8,10 @@ type ProjectPageProps = {
 }
 
 export async function generateStaticParams() {
-  const reservedSlugs = new Set(["algorithmic-trading-backtester"])
+  const reservedSlugs = new Set([
+    "algorithmic-trading-backtester",
+    "spotify-dcf"
+  ])
   return projects
     .filter((project) => !reservedSlugs.has(project.slug))
     .map((project) => ({ slug: project.slug }))

@@ -20,6 +20,12 @@ const results = [
   { figure: "0.678", label: "AUC, against 0.679 for LendingClub's own grades" }
 ]
 
+const pitch = [
+  { figure: "HOLD", label: "my rating, December 28, 2026" },
+  { figure: "$570", label: "12-month price target" },
+  { figure: "$620", label: "share price that day" }
+]
+
 const building = [
   "Trading Strategy Backtester in Python",
   "Securities Industry Essentials (SIE) exam prep",
@@ -110,6 +116,35 @@ export default function HomePage() {
                 <dd className="font-display text-5xl text-white">
                   {item.figure}
                 </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <section className="mx-auto grid w-full max-w-6xl gap-10 px-6 pt-20 md:pt-28 lg:grid-cols-2 lg:gap-20">
+        <div>
+          <p className="text-base text-accent-500">Valuation project</p>
+          <h2 className="mt-3 text-4xl font-medium md:text-5xl">
+            Spotify DCF Model
+          </h2>
+          <p className="mt-6">
+            <Link href="/projects/spotify-dcf" className="btn-primary">
+              Try the live model
+            </Link>
+          </p>
+        </div>
+        <div>
+          <p className="text-lg text-slate-600">
+            Works out what one Spotify share is worth. Change the growth, margin
+            or share price and watch the rating move between buy, hold and sell.
+          </p>
+          <p className="mt-3 text-base text-slate-500">Excel / PowerPoint</p>
+          <dl className="mt-8 grid grid-cols-3 gap-6 border-t border-slate-300 pt-6">
+            {pitch.map((item) => (
+              <div key={item.label} className="flex flex-col-reverse justify-end">
+                <dt className="mt-1 text-base text-slate-600">{item.label}</dt>
+                <dd className="font-display text-3xl text-ink">{item.figure}</dd>
               </div>
             ))}
           </dl>

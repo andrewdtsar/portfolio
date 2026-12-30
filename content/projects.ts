@@ -47,6 +47,26 @@ export const projects: Project[] = [
     ]
   },
   {
+    slug: "spotify-dcf",
+    title: "Spotify DCF Model and Stock Pitch",
+    year: "2026",
+    status: "Completed",
+    tags: ["Finance", "Valuation", "Excel"],
+    tools: ["Excel", "PowerPoint", "Claude"],
+    summary:
+      "Works out what one Spotify share is worth, with a live model where you can change the numbers.",
+    impact: "HOLD, with a 12-month target of $570 against a $619.51 share price.",
+    details:
+      "Three linked financial statements feed a ten-year cash flow forecast, checked against ten similar companies.",
+    highlights: [
+      "Three linked statements, a ten-year DCF and ten comparable companies",
+      "Bear, base and bull cases, sensitivity tables and 1,000 simulated futures"
+    ],
+    links: [
+      { label: "View on GitHub", href: "https://github.com/andrewdtsar/Spotify-DCF" }
+    ]
+  },
+  {
     slug: "algorithmic-trading-backtester",
     title: "Trading Strategy Backtester",
     year: "2026",
