@@ -69,6 +69,14 @@ export const certifications = [
     ]
   },
   {
+    title: "Bloomberg Market Concepts (BMC)",
+    issuer: "Bloomberg",
+    date: "In Progress",
+    bullets: [
+      "Completing Bloomberg Terminal modules on economic indicators, currencies, fixed income, and equities"
+    ]
+  },
+  {
     title: "CS50: Introduction to Computer Science",
     issuer: "Harvard / edX",
     date: "Nov 2023",
