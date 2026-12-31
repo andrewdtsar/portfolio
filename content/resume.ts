@@ -56,7 +56,7 @@ export const certifications = [
     issuer: "Adventis",
     date: "Nov 2026",
     bullets: [
-      "Built a fully circular, properly formatted 3-statement financial model from scratch in under 90 minutes",
+      "Built a fully circular 3-statement financial model from scratch in under 90 minutes",
       "Scored 90%+ on two exams covering financial modeling, accounting, corporate finance, valuation, and LBOs"
     ]
   },
@@ -66,14 +66,6 @@ export const certifications = [
     date: "In Progress",
     bullets: [
       "Preparing for FINRA's entry-level exam covering capital markets, securities products, trading, and regulation"
-    ]
-  },
-  {
-    title: "Bloomberg Market Concepts (BMC)",
-    issuer: "Bloomberg",
-    date: "In Progress",
-    bullets: [
-      "Completing Bloomberg Terminal modules on economic indicators, currencies, fixed income, and equities"
     ]
   },
   {
@@ -87,11 +79,6 @@ export const certifications = [
 ]
 
 export const skills = [
-  { label: "Programming", items: "Python, SQL, R (RStudio), Stata" },
-  {
-    label: "Data & Analytics",
-    items: "Regression analysis, data cleaning, backtesting, CSV data pipelines"
-  },
   {
     label: "Excel / Sheets",
     items:
@@ -99,6 +86,11 @@ export const skills = [
   },
   {
     label: "Finance",
-    items: "3-statement modeling, forecasting, scenario analysis, intrinsic and relative valuation"
+    items: "3-statement modeling, DCF, comparable companies, forecasting, scenario analysis"
+  },
+  { label: "Programming", items: "Python, SQL, R (RStudio), Stata" },
+  {
+    label: "Data & AI",
+    items: "Regression analysis, data cleaning, backtesting, workflow automation with Claude Code"
   }
 ]
